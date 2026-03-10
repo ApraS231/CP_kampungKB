@@ -1,0 +1,192 @@
+{
+    "beranda": {
+        "title": "Selamat Datang di Kampung KB Bestari",
+        "description": "Kampung KB Bestari Belimbing adalah wadah kegiatan terpadu program kependudukan, keluarga berencana dan pembangunan keluarga, serta kegiatan lintas sektor.",
+        "carousel_images": [
+            "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80",
+            "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80"
+        ]
+    },
+    "agenda_global": [
+        {
+            "date": "2026-03-15",
+            "title": "Penyuluhan BKB",
+            "time": "09:00",
+            "description": "Kegiatan penyuluhan Bina Keluarga Balita."
+        },
+        {
+            "date": "2026-03-20",
+            "title": "Posyandu Lansia",
+            "time": "08:30",
+            "description": "Pemeriksaan kesehatan rutin untuk lansia."
+        }
+    ],
+    "programs": {
+        "bkb": {
+            "title": "Bina Keluarga Balita (BKB)",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Membangun generasi cerdas melalui stimulasi dini pada balita."
+                },
+                {
+                    "type": "image",
+                    "url": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&q=80"
+                },
+                {
+                    "type": "stats",
+                    "label": "Kader Aktif",
+                    "value": "15"
+                }
+            ],
+            "sub_programs": [
+                {
+                    "title": "BKB Holistik Integratif",
+                    "description": "Layanan BKB terpadu."
+                },
+                {
+                    "title": "BKB Kemas",
+                    "description": "BKB Kit untuk keluarga."
+                },
+                {
+                    "title": "BKB Kit Stunting",
+                    "description": "Edukasi gizi dan stunting blabla"
+                },
+                {
+                    "title": "BKB Posyandu",
+                    "description": "Dukungan posyandu terpadu"
+                },
+                {
+                    "title": "BKB Parenting",
+                    "description": "Bimbingan untuk orang tua"
+                }
+            ],
+            "carousel_images": [
+                "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&q=80"
+            ],
+            "agendas": []
+        },
+        "bkl": {
+            "title": "Bina Keluarga Lansia (BKL) Sehat Bahagia",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Mewujudkan lansia tangguh, mandiri, dan produktif."
+                },
+                {
+                    "type": "stats",
+                    "label": "Lansia Tangguh",
+                    "value": "42"
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "bkr": {
+            "title": "Bina Keluarga Remaja (BKR) Be Healthy",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Pendampingan remaja untuk masa depan gemilang."
+                },
+                {
+                    "type": "stats",
+                    "label": "Remaja Binaan",
+                    "value": "38"
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "sekolah_lansia": {
+            "title": "Sekolah Lansia Sehat Bahagia",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Pemberdayaan lansia sepanjang hayat."
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "uppka": {
+            "title": "UPPKA",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Usaha Peningkatan Pendapatan Keluarga Akseptor."
+                },
+                {
+                    "type": "stats",
+                    "label": "Kelompok Usaha",
+                    "value": "5"
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "pik_r": {
+            "title": "PIK-R Heroin",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Pusat Informasi dan Konseling Remaja."
+                },
+                {
+                    "type": "stats",
+                    "label": "Konselor Sebaya",
+                    "value": "12"
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "pesat_bestari": {
+            "title": "Pesat Bestari",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Program pendampingan terpadu Kampung KB."
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "dashat_bestari": {
+            "title": "Dashat Bestari",
+            "bento_intro": [
+                {
+                    "type": "text",
+                    "content": "Dapur Sehat Atasi Stunting di Kampung KB."
+                }
+            ],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        },
+        "rumah_dataku_bestari": {
+            "title": "Rumah Dataku Bestari",
+            "bento_intro": [],
+            "sub_programs": [],
+            "carousel_images": [],
+            "agendas": []
+        }
+    },
+    "footer": {
+        "site_description": "Portal resmi Kampung Keluarga Berkualitas (Kampung KB) Bestari, Desa Belimbing, Kabupaten Hulu Sungai Utara.",
+        "address": "Desa Belimbing, Kec. Sungai Pandan\nKabupaten Hulu Sungai Utara\nProvinsi Kalimantan Selatan, 71455",
+        "phone": "+62 812-3456-7890",
+        "email": "info@bestaribelimbing.desa.id",
+        "social_links": {
+            "instagram": "https://instagram.com/kampungkb.bestari",
+            "facebook": "https://facebook.com/kampungkb.bestari",
+            "website": "https://bestaribelimbing.desa.id"
+        }
+    }
+}
