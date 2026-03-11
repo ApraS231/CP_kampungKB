@@ -16,7 +16,7 @@ interface Agenda {
     date: string;
     title: string;
     time: string;
-    description: string;
+    description?: string;
 }
 
 interface AgendaCalendarProps {

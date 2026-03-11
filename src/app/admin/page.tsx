@@ -155,7 +155,7 @@ export default function AdminDashboardPage() {
                         <div className="flex items-center gap-3 w-full md:w-auto">
                             {/* Show Program Selector only when Programs tab is active */}
                             {activeTab === 'programs' && programKeys.length > 0 && (
-                                <Select value={activeProgramKey} onValueChange={setActiveProgramKey}>
+                                <Select value={activeProgramKey} onValueChange={(val) => setActiveProgramKey(val || '')}>
                                     <SelectTrigger className="w-full md:w-[240px] bg-white border-slate-200 h-10 rounded-xl">
                                         <SelectValue placeholder="Pilih Program" />
                                     </SelectTrigger>
